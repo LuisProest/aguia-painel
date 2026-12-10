@@ -36,7 +36,8 @@ a{color:#8a4b00}.info{color:#57534e;font-size:.95rem}
   <li><strong>Dinheiro e estoque:</strong> notas fiscais, contas a pagar e a receber, produtos, preços, e nome e CPF ou CNPJ de fornecedores.</li>
   <li><strong>Documentos:</strong> nome, tamanho e data dos relatórios entregues pela Proest, para você abri-los pelo ag.ia.</li>
   <li><strong>Histórico de alterações:</strong> quem mudou um dado, quando, e o valor antes e depois.</li>
-  <li><strong>Localização:</strong> usada só quando você pede para saber em que talhão está. O cálculo é feito no seu aparelho, e a posição não é enviada nem guardada.</li>
+  <li><strong>Localização:</strong> usada para saber em que talhão você está, quando você toca em “Onde estou” ou em “Falar”. O cálculo é feito no seu aparelho, e a posição não é enviada. <strong>Há uma exceção:</strong> quando você está no talhão e cria um trabalho novo pela fala, o ponto do GPS é guardado junto do trabalho. Quem vê o trabalho vê o ponto. Para lançar sem o ponto, use o “Falar” da ficha do talhão.</li>
+  <li><strong>Voz:</strong> o botão “Falar” transforma em texto o que você diz. O ag.ia não recebe nem guarda o áudio. Guarda só os dados do trabalho que você conferir e confirmar.</li>
 </ul>
 <h2>3. De onde vêm</h2>
 <p>Parte é lançada por você e sua equipe. Parte vem de outros sistemas da Proest: o Equalise, com a parte agronômica, e o Pluvio, com a chuva das propriedades liberadas.</p>
@@ -49,7 +50,7 @@ a{color:#8a4b00}.info{color:#57534e;font-size:.95rem}
 </ul>
 <p>Não vendemos dados nem os usamos para publicidade.</p>
 <h2>5. Base legal (LGPD)</h2>
-<p>Tratamos os dados para executar o serviço contratado e, no histórico de alterações e na segurança, por legítimo interesse. A localização depende da permissão dada no aparelho.</p>
+<p>Tratamos os dados para executar o serviço contratado e, no histórico de alterações e na segurança, por legítimo interesse. A localização e o microfone dependem da permissão dada no aparelho, que você pode retirar nas configurações.</p>
 <h2>6. Quem vê o quê</h2>
 <p>Cada pessoa vê somente as contas e fazendas a que tem acesso, com conferência no próprio banco de dados. Dinheiro e estoque são vistos só por quem tem o papel de dono da conta.</p>
 <p><strong>Nesta fase de construção, o responsável pelo ag.ia na Proest também tem o papel de dono em todas as contas</strong>, para testar e corrigir o sistema. Portanto, ele vê inclusive o dinheiro e o estoque.</p>
@@ -59,6 +60,7 @@ a{color:#8a4b00}.info{color:#57534e;font-size:.95rem}
   <li><strong>Páginas e rotinas automáticas:</strong> GitHub. As rotinas que trazem dados do Equalise e do Pluvio rodam nos servidores dele, que podem ficar fora do Brasil.</li>
   <li><strong>Documentos:</strong> Dropbox, onde a Proest guarda os relatórios.</li>
   <li><strong>Leitura de nota em PDF:</strong> quando você usa essa função, o PDF é enviado à Anthropic, empresa de inteligência artificial nos Estados Unidos, só para ler os campos. O ag.ia não guarda o PDF; guarda os dados que você conferir. O arquivo XML é lido no seu aparelho e não vai para esse serviço.</li>
+  <li><strong>Fala:</strong> quem transforma a voz em texto é o serviço de voz do seu navegador ou aparelho, como o do Google ou o da Apple, e o áudio pode ser enviado a ele. Quando você para de falar, ou toca em “Entender”, o texto vai para a Anthropic, nos Estados Unidos, junto com a lista de trabalhos em aberto daquele talhão (tipo, data, produtos e doses), para virar os dados do trabalho. Se preferir não usar a voz, escreva: só o texto é enviado.</li>
   <li><strong>Imagens de satélite:</strong> ao abrir o mapa, seu aparelho busca as imagens na Esri, que recebe o seu endereço de internet e a região do mapa.</li>
   <li><strong>Autoridades</strong>, quando a lei ou uma ordem judicial exigir.</li>
 </ul>
